@@ -1,0 +1,6 @@
+extracted/
+.re-venv/
+.wineprefix/
+*.pyc
+__pycache__/
+.godot/
