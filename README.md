@@ -33,7 +33,7 @@ copy of the game.
 |---|---|
 | `tools/unpak.py` | list/extract 49Games `PACK` v2 archives (`balance/packfile/levels/speech.pak`) |
 | `tools/finchunks.py` | walk `0xDEADBEEF` chunk containers (`.fin/.scl/.dat`) |
-| `tools/fin2png.py` | export BMAP texture chunks as PNG (ARGB8888/8bpp/DXT) |
+| `tools/fin2png.py` | export BMAP texture chunks as PNG (ARGB8888, 8-bit, DXT1; other formats are skipped) |
 | `tools/explore_pak.py` | forensic probe used to crack the container (kept for reference) |
 
 Format documentation lives in [`docs/re/`](docs/re/).
